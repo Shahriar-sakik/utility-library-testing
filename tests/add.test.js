@@ -1,3 +1,6 @@
+/**
+ * Test add() for checkout totals, including zero, decimals and integer limits.
+ */
 import { describe, it, expect } from 'vitest';
 import { add } from '../src/math/basicMathUtils.js';
 

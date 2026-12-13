@@ -1,8 +1,7 @@
 {
   "name": "utility-library-testing",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Unit tests for a JavaScript utility library used in SmartCart checkout scenarios",
   "directories": {
     "doc": "docs"
   },
@@ -11,7 +10,7 @@
     "coverage": "vitest run --coverage"
   },
   "keywords": [],
-  "author": "",
+  "author": "Md Shahriar Hossain",
   "license": "ISC",
   "type": "module",
   "devDependencies": {

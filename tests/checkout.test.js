@@ -1,3 +1,9 @@
+/**
+ * Test nine SmartCart checkout utilities.
+ * Cart totals and contents use subtract, multiply, sum and isEmpty.
+ * Input checks use isInteger, inRange and isEmail.
+ * Coupon and delivery dates use isBefore and isSameDay.
+ */
 import { describe, it, expect } from 'vitest';
 import { subtract, multiply } from '../src/math/basicMathUtils.js';
 import { sum } from '../src/math/statisticsUtils.js';
