@@ -33,4 +33,4 @@ Open `coverage/index.html` to inspect individual files. On each push, GitHub Act
 
 ## Coverage scope
 
-The assignment limits direct testing to 10 functions across six files. The Coveralls badge measures coverage across all 47 JavaScript files under `src/`. A passing test run means the tested cases passed. Other functions, including those in the same files, can still have uncovered lines.
+The 87 test cases target 10 functions in six source files. The Coveralls badge shows coverage across all 47 JavaScript files under `src/`. All 87 tests can pass even when much of the library remains untested.

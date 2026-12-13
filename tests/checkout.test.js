@@ -1,5 +1,6 @@
 /**
- * Test nine SmartCart checkout utilities.
+ * This file tests nine of the ten functions selected for SmartCart.
+ * The tests for add() are in add.test.js.
  * Cart totals and contents use subtract, multiply, sum and isEmpty.
  * Input checks use isInteger, inRange and isEmail.
  * Coupon and delivery dates use isBefore and isSameDay.
