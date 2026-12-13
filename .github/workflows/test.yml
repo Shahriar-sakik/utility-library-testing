@@ -1,0 +1,34 @@
+name: Unit Tests and Coverage
+
+# Run the workflow on every push
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Run Unit Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      # Download repository files
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      # Configure Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      # Install project dependencies
+      - name: Install dependencies
+        run: npm ci
+
+      # Execute unit tests
+      - name: Run unit tests
+        run: npm test
