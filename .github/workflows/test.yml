@@ -1,6 +1,5 @@
 name: Unit Tests and Coverage
 
-# Run the workflow on every push
 on:
   push:
   workflow_dispatch:
@@ -14,21 +13,28 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Download repository files
+      # Checkout source code
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      # Configure Node.js
+      # Install Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
           node-version: '24'
           cache: 'npm'
 
-      # Install project dependencies
+      # Install dependencies
       - name: Install dependencies
         run: npm ci
 
-      # Execute unit tests
-      - name: Run unit tests
-        run: npm test
+      # Run tests and generate coverage
+      - name: Run tests with coverage
+        run: npm run coverage
+
+      # Upload coverage report to Coveralls
+      - name: Upload coverage to Coveralls
+        uses: coverallsapp/github-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          file: coverage/lcov.info
