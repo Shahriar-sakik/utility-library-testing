@@ -1,0 +1,26 @@
+# Project dependencies
+node_modules/
+
+# Test coverage reports
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
